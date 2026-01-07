@@ -16,7 +16,6 @@ async fn main() -> anyhow::Result<()> {
     // Start mempool ingestion loop
     ingestor.start_mempool_stream(mempool.clone()).await?;
 
-    Ok(())
-    
+   Ok(())
 }
 
